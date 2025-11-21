@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Brandon\\Documents\\Smart Manager\\SmartManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{920C1166-97C6-4503-99FF-27A6B110299E}|SmartManager.Presentation\\SmartManager.Presentation.csproj|c:\\users\\brandon\\documents\\smart manager\\smartmanager\\smartmanager.presentation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{920C1166-97C6-4503-99FF-27A6B110299E}|SmartManager.Presentation\\SmartManager.Presentation.csproj|solutionrelative:smartmanager.presentation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65333645-77F8-436B-8351-D2E1BC06C8FA}|SmartManager.Models\\SmartManager.Models.csproj|c:\\users\\brandon\\documents\\smart manager\\smartmanager\\smartmanager.models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65333645-77F8-436B-8351-D2E1BC06C8FA}|SmartManager.Models\\SmartManager.Models.csproj|solutionrelative:smartmanager.models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920C1166-97C6-4503-99FF-27A6B110299E}|SmartManager.Presentation\\SmartManager.Presentation.csproj|c:\\users\\brandon\\documents\\smart manager\\smartmanager\\smartmanager.presentation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920C1166-97C6-4503-99FF-27A6B110299E}|SmartManager.Presentation\\SmartManager.Presentation.csproj|solutionrelative:smartmanager.presentation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\Brandon\\Documents\\Smart Manager\\SmartManager\\SmartManager.Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "SmartManager.Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\Brandon\\Documents\\Smart Manager\\SmartManager\\SmartManager.Models\\Categoria.cs",
+              "RelativeToolTip": "SmartManager.Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T02:05:55.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Brandon\\Documents\\Smart Manager\\SmartManager\\SmartManager.Presentation\\Form1.cs",
+              "RelativeDocumentMoniker": "SmartManager.Presentation\\Form1.cs",
+              "ToolTip": "C:\\Users\\Brandon\\Documents\\Smart Manager\\SmartManager\\SmartManager.Presentation\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SmartManager.Presentation\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:47:31.702Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Brandon\\Documents\\Smart Manager\\SmartManager\\SmartManager.Presentation\\Form1.cs",
+              "RelativeDocumentMoniker": "SmartManager.Presentation\\Form1.cs",
+              "ToolTip": "C:\\Users\\Brandon\\Documents\\Smart Manager\\SmartManager\\SmartManager.Presentation\\Form1.cs",
+              "RelativeToolTip": "SmartManager.Presentation\\Form1.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T00:27:58.145Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
